@@ -1,0 +1,99 @@
+/* 
+Estilos personalizados 
+*/
+
+    .filter-btn {
+      padding: 0.5rem 1rem;
+      border-radius: 0.5rem;
+      font-weight: 500;
+      transition: all 0.2s;
+      background-color: #f3f4f6;
+      color: #374151;
+    }
+
+    .filter-btn:hover {
+      background-color: #e5e7eb;
+    }
+
+    .filter-btn.active {
+      background-color: #9333ea;
+      color: white;
+    }
+
+    .filter-btn.active:hover {
+      background-color: #7e22ce;
+    }
+
+    .task-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 1rem;
+      border-radius: 0.5rem;
+      border: 2px solid;
+      transition: all 0.2s;
+    }
+
+    .task-item.active {
+      background-color: #f9fafb;
+      border-color: #e5e7eb;
+    }
+
+    .task-item.active:hover {
+      border-color: #c084fc;
+    }
+
+    .task-item.completed {
+      background-color: #f0fdf4;
+      border-color: #bbf7d0;
+    }
+
+    .task-checkbox {
+      flex-shrink: 0;
+      width: 1.5rem;
+      height: 1.5rem;
+      border-radius: 9999px;
+      border: 2px solid;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .task-checkbox.active {
+      border-color: #9ca3af;
+    }
+
+    .task-checkbox.active:hover {
+      border-color: #9333ea;
+    }
+
+    .task-checkbox.completed {
+      background-color: #22c55e;
+      border-color: #22c55e;
+    }
+
+    .task-text {
+      flex: 1;
+      color: #1f2937;
+    }
+
+    .task-text.completed {
+      text-decoration: line-through;
+      color: #6b7280;
+    }
+
+    .delete-btn {
+      flex-shrink: 0;
+      color: #ef4444;
+      padding: 0.25rem;
+      border-radius: 0.25rem;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .delete-btn:hover {
+      color: #dc2626;
+      background-color: #fee2e2;
+    }
